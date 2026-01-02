@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #8d9db4;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background: #93b3d3;
+    padding: 15px;
+}
+
+nav a {
+    color: rgb(187, 124, 124);
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background: rgb(209, 139, 139);
+    padding: 20px;
+    border-radius: 6px;
+}
+
+h1 {
+    color: #668568;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px 0;
+    width: 100%;
+}
+
+button {
+    background: #75b7e2;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.flash {
+    color: rgb(112, 153, 112);
+}
